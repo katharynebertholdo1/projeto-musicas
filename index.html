@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cadastro — Do Zero ao Deploy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Do Zero ao Deploy — Cadastro (staging)</h1>
+  </header>
+
+  <main id="app">
+    <section class="card">
+      <h2>Cadastro de Usuário</h2>
+      <form id="registerForm">
+        <label>
+          Nome<br />
+          <input type="text" name="name" id="name" required />
+        </label>
+        <br />
+        <label>
+          Email<br />
+          <input type="email" name="email" id="email" required />
+        </label>
+        <br />
+        <label>
+          Senha<br />
+          <input type="password" name="password" id="password" required minlength="6" />
+        </label>
+        <br />
+        <button type="submit">Cadastrar</button>
+        <div id="registerMsg" class="small" role="status"></div>
+      </form>
+    </section>
+
+    <section id="debug" class="card small">
+      <h3>Debug / Dicas</h3>
+      <p>Use branch <strong>staging</strong> para desenvolvimento e abra um PR para <strong>main</strong> antes do merge.</p>
+    </section>
+  </main>
+
+  <footer>
+    <small>Skeleton de atividade — não coloque chaves em repositório público.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

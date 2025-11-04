@@ -1,0 +1,14 @@
+{
+  "name": "do-zero-ao-deploy",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vercel dev",
+    "test": "jest"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
